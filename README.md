@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-Welcome to my personal GitHub hub! I’m a second-year B.Tech IT student at NSUT passionate about game development and inspired by titles like PUBG, Fortnite, RDR2, and Hollow Knight. This repository is a collection of my journey—showcasing projects that bring together creativity and tech, from mobile games built with Unity to machine learning experiments and hackathon-ready prototypes.
+Welcome to my personal GitHub hub! I’m a second-year B.Tech IT student at NSUT passionate about game development and inspired by games like PUBG, Fortnite, RDR2, and Hollow Knight. This repository is a collection of my journey—showcasing projects that bring together creativity and tech, from mobile games built with Unity to machine learning experiments and hackathon-ready prototypes.
 Here, you’ll find:
 
 * Game Development Projects: Unity-based prototypes and game mechanics experiments.
